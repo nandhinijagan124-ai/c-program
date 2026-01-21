@@ -1,0 +1,17 @@
+#include <stdio.h>
+int main() {
+ int secret = 5;
+ int guess;
+ int attempts = 0;
+ printf("Guess the number (1 to 10):\n");
+ do {
+ scanf("%d", &guess);
+ attempts++;
+ if (guess > secret)
+ printf("Too high!\n");
+ else if (guess < secret)
+ printf("Too low!\n");
+ } while (guess != secret);
+ printf("You guessed the number in %d attempts.\n", attempts);
+ return 0;
+}
